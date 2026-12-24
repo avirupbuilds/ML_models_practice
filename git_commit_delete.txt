@@ -1,0 +1,11 @@
+git reset HEAD~1 #only removes the commit but the file is there in the repo and tracked
+git reset --hard HEAD~1 #only removes the commit band the file is not there and not tracked
+
+Command	Commit removed from branch?	Changes staged?
+git reset --soft HEAD~1	Yes	Yes
+git reset --mixed HEAD~1	Yes	No
+git reset --hard HEAD~1	Yes	No, changes discarded
+
+git reset --hard HEAD~2 => 2 commits 
+
+git update-ref -d HEAD (deletes all commits)
