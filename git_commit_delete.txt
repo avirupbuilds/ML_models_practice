@@ -9,3 +9,4 @@ git reset --hard HEAD~1	Yes	No, changes discarded
 git reset --hard HEAD~2 => 2 commits 
 
 git update-ref -d HEAD (deletes all commits)
+git push --force-with-lease origin main
